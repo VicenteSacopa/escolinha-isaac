@@ -1,0 +1,7 @@
+{
+  "name": "Escolinha Isaac do Cunene",
+  "description": "Website oficial da Academia de Futebol Escolinha Isaac do Cunene em Angola. Formando os talentos do futebol angolano.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
